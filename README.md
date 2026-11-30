@@ -60,5 +60,6 @@ Sebaran nasabah per kota, transaksi per kategori dan channel, kartu per tipe dan
 ## Kontak
 
 Eka Rezky Setiawarno
-LinkedIn: <isi link LinkedIn></isi>[www.linkedin.com/in/setiawarno-eka](https://www.linkedin.com/in/setiawarno-eka)
+LinkedIn: https://www.linkedin.com/in/setiawarno-eka/
+
 Portofolio: https://portofolio-eka-rezky-data-analyst.vercel.app/
